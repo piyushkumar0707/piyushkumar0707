@@ -1,0 +1,47 @@
+{
+  "profile": {
+    "name": "Piyush Kumar Singh",
+    "github": "piyushkumar0707",
+    "status": "Open to 2027 roles",
+    "roles": ["Backend", "Full-stack", "AI"],
+    "current": "AI Dev Trainee @ Kommonify Ventures",
+    "location": "Gwalior, India"
+  },
+  "highlights": [
+    { "label": "AINCAT 2026", "value": "AIR 254", "detail": "98.55%ile · Naukri Young Turks" },
+    { "label": "Amazon ML Summer School", "value": "Top 3,000", "detail": "2026 pan-India shortlist" },
+    { "label": "GSSoC 2025 · Top 1%", "value": "#32 / 3,414", "detail": "48+ merged PRs · 10+ repos" },
+    { "label": "Problem solving", "value": "630+ DSA", "detail": "LeetCode · GfG · Code360" }
+  ],
+  "projects": [
+    {
+      "id": "mediqueue",
+      "title": "MediQueue",
+      "year": "2025",
+      "subtitle": "3-role healthcare operations platform with an encrypted Health-Vault",
+      "tech": ["React 18", "Node.js", "Express", "MongoDB", "Redis", "Socket.io", "AES-256-GCM", "Groq LLaMA", "GitHub Actions"],
+      "bench": [{ "label": "Avg query latency · 150K records", "before": 79.7, "after": 5.3, "unit": "ms", "delta": "−93%" }],
+      "metrics": [
+        { "value": "1,000 / 1,000", "label": "Unique atomic queue numbers under concurrency" },
+        { "value": "600 / 600", "label": "Authenticated Socket.io alerts across 120 clients" },
+        { "value": "AES-256-GCM", "label": "Envelope encryption, IDs bound as AAD" },
+        { "value": "32+ CI tests", "label": "Lint, Jest, integration & Playwright smoke" }
+      ]
+    },
+    {
+      "id": "travira",
+      "title": "Travira",
+      "year": "2025",
+      "subtitle": "3-service tourist safety platform with ML risk scoring",
+      "tech": ["React", "Node.js", "Express", "FastAPI", "scikit-learn", "MongoDB", "Socket.io", "Docker"],
+      "bench": [
+        { "label": "Location-update throughput", "before": 22, "after": 49, "unit": "req/s", "delta": "2.2×" },
+        { "label": "p95 latency · 10 clients", "before": 549, "after": 289, "unit": "ms", "delta": "−47%" }
+      ],
+      "metrics": [
+        { "value": "0 race 500s", "label": "Was 69–79% VersionError 500s at 5 clients" },
+        { "value": "41 CI tests", "label": "Shared HS256 JWT, RBAC & ownership checks" }
+      ]
+    }
+  ]
+}

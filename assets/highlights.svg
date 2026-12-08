@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" fill="none" role="img">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+    <stop offset="0" stop-color="#ff7a18"/><stop offset="0.52" stop-color="#ff3d7f"/><stop offset="1" stop-color="#b44bff"/>
+  </linearGradient>
+  <clipPath id="clip"><rect width="1200" height="150" rx="18"/></clipPath>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="rgba(255,255,255,0.045)" stroke-width="1"/></pattern>
+  <linearGradient id="gh" x1="48" y1="0" x2="230" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#ff7a18"/><stop offset="0.52" stop-color="#ff3d7f"/><stop offset="1" stop-color="#b44bff"/>
+  </linearGradient><radialGradient id="gD"><stop offset="0" stop-color="#ff3d7f" stop-opacity="0.25"/><stop offset="1" stop-color="#ff3d7f" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; letter-spacing: 0.06em; }
+  .pulse { animation: pulse 2s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: 0.3; } }
+  
+</style>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="150" fill="#07070a"/><circle cx="200" cy="150" r="260" fill="url(#gD)"/>
+  
+    
+    <text x="48" y="46" class="mono" fill="#6c6c7a" font-size="12">AINCAT 2026</text>
+    <text x="48" y="92" font-size="36" font-weight="800" letter-spacing="-1" fill="url(#gh)">AIR 254</text>
+    <text x="48" y="120" fill="#a3a3b0" font-size="15">98.55%ile · Naukri Young Turks</text>
+    <line x1="312" y1="28" x2="312" y2="122" stroke="rgba(255,255,255,0.09)"/>
+    <text x="336" y="46" class="mono" fill="#6c6c7a" font-size="12">AMAZON ML SUMMER SCHOOL</text>
+    <text x="336" y="92" font-size="36" font-weight="800" letter-spacing="-1" fill="#f6f6f8">Top 3,000</text>
+    <text x="336" y="120" fill="#a3a3b0" font-size="15">2026 pan-India shortlist</text>
+    <line x1="600" y1="28" x2="600" y2="122" stroke="rgba(255,255,255,0.09)"/>
+    <text x="624" y="46" class="mono" fill="#6c6c7a" font-size="12">GSSOC 2025 · TOP 1%</text>
+    <text x="624" y="92" font-size="36" font-weight="800" letter-spacing="-1" fill="#f6f6f8">#32 / 3,414</text>
+    <text x="624" y="120" fill="#a3a3b0" font-size="15">48+ merged PRs · 10+ repos</text>
+    <line x1="888" y1="28" x2="888" y2="122" stroke="rgba(255,255,255,0.09)"/>
+    <text x="912" y="46" class="mono" fill="#6c6c7a" font-size="12">PROBLEM SOLVING</text>
+    <text x="912" y="92" font-size="36" font-weight="800" letter-spacing="-1" fill="#f6f6f8">630+ DSA</text>
+    <text x="912" y="120" fill="#a3a3b0" font-size="15">LeetCode · GfG · Code360</text>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="149" rx="17.5" stroke="rgba(255,255,255,0.09)"/>
+</svg>

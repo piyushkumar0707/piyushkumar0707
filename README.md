@@ -1,239 +1,164 @@
-<div align="center">
+<a href="https://piyush-singh.dev/">
+  <img src="./assets/header.svg" width="100%" alt="Piyush Kumar Singh — Backends that hold up under load, and AI that ships." />
+</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=70A5FD&center=true&vCenter=true&width=680&lines=Hi+%F0%9F%91%8B%2C+I'm+Piyush+Kumar+Singh;Full-Stack+%26+Backend+Developer;LLM+Post-Training+Intern+%40+Ethara+AI;GSSoC+2025+Top+1%25+%E2%80%94+Rank+%2332+%2F+3414" alt="Typing SVG" />
+<p align="center">
+  <a href="https://piyush-singh.dev/"><img src="https://img.shields.io/badge/Portfolio-piyush--singh.dev-ff3d7f?style=for-the-badge&labelColor=0e0e14" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/piyush-kumar-singh-702360287/"><img src="https://img.shields.io/badge/LinkedIn-Connect-ff5a1f?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0e0e14" alt="LinkedIn" /></a>
+  <a href="mailto:121piyush466mits@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-b44bff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0e0e14" alt="Email" /></a>
+  <a href="https://leetcode.com/u/piyushsingh_07/"><img src="https://img.shields.io/badge/LeetCode-piyushsingh__07-ffa116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0e0e14" alt="LeetCode" /></a>
+</p>
 
-<br/>
+<p align="center">
+  <b>Résumé →</b>
+  <a href="https://piyush-singh.dev/resumes/Piyush_Fullstack_Resume.pdf">Full-stack</a> ·
+  <a href="https://piyush-singh.dev/resumes/Piyush_Backend_Resume.pdf">Backend</a> ·
+  <a href="https://piyush-singh.dev/resumes/Piyush_AI_Developer_Resume.pdf">AI / LLM</a>
+</p>
 
-**B.Tech AI & Robotics · MITS Gwalior &nbsp;|&nbsp; CGPA: 8.14 &nbsp;|&nbsp; 📍 Gwalior, India**
+<br />
 
-<br/>
+### Hey, I'm Piyush 👋
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-piyush--singh.dev-70A5FD?style=for-the-badge)](https://piyush-singh.dev/)
-[![Resume](https://img.shields.io/badge/📄_Resume-View_PDF-4CAF50?style=for-the-badge)](https://drive.google.com/file/d/1n1eliozdrsCJtf1pX_xYumgdh0ILULig/view?usp=sharing)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/piyush-kumar-singh-702360287/)
-[![Gmail](https://img.shields.io/badge/Gmail-Mail_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:121piyush466mits@gmail.com)
+I'm a backend, full-stack and AI engineer. Right now I build production LLM tools at **Kommonify Ventures** while finishing my B.Tech at **MITS Gwalior**. I like race conditions, honest benchmarks, and software people quietly depend on: I profile before I optimise, and I write the regression test before I call it fixed.
 
-<br/>
+|  |  |
+|---|---|
+| 🛠️ **Building** | The AI résumé builder on Kommon School's dashboard, live across partner colleges |
+| 🔬 **Exploring** | Voice-first communication assessments · a CEFR English lab · Versant-style tests |
+| 🎓 **Studying** | B.Tech IT (AI & Robotics), MITS Gwalior · 2023 – 2027 · CGPA 7.79 |
+| 🎯 **Looking for** | SDE, backend and AI engineering roles for 2027 |
 
-![Profile Views](https://komarev.com/ghpvc/?username=piyushkumar0707&color=70A5FD&style=for-the-badge&label=Profile+Views)
-![GitHub followers](https://img.shields.io/github/followers/piyushkumar0707?style=for-the-badge&color=blue)
-![GitHub Stars](https://img.shields.io/github/stars/piyushkumar0707?style=for-the-badge&color=yellow)
+<img src="./assets/highlights.svg" width="100%" alt="AIR 254 in AINCAT 2026 · Amazon ML Summer School 2026 top 3,000 · GSSoC 2025 rank 32 of 3,414 · 630+ DSA problems" />
 
-</div>
+<br />
 
----
+## Selected work
 
-## 🚀 About Me
+<a href="https://github.com/piyushkumar0707/MediQueue">
+  <img src="./assets/mediqueue.svg" width="100%" alt="MediQueue: average query latency cut 93%, from 79.7 ms to 5.3 ms on 150K records" />
+</a>
 
-```ts
-const piyush = {
-  role      : "Full-Stack & Backend Developer",
-  intern    : "LLM Post-Training Intern @ Ethara AI (Evaluated 10,000+ daily LLM interactions)",
-  education : "B.Tech AI & Robotics — MITS Gwalior (3rd Year) · CGPA: 8.14",
-  openSource: "GSSoC 2025 Top 1% · Rank #32/3414 · 48+ Merged PRs · 5,000+ LOC",
-  dsa       : "499+ problems solved (140 Easy · 292 Medium · 67 Hard) · 800+ GitHub contributions",
-  focus     : ["Backend Systems", "REST APIs", "Real-Time Apps", "AI/LLM Integration"],
-  openTo    : ["Backend Internships", "Full-Stack Roles", "AI/LLM Projects"],
-};
-```
+A healthcare platform for patients, doctors and admins: atomic appointment queueing, an AES-256-GCM encrypted medical-record vault, real-time Socket.io alerts, and PII-redacted LLaMA symptom triage.
+**[Live demo](https://medi-queue-ten.vercel.app/)** · **[Code](https://github.com/piyushkumar0707/MediQueue)**
 
----
+<details>
+<summary><b>Engineering notes</b></summary>
+<br />
 
-## 💼 Experience
+- **Envelope encryption.** Every uploaded record gets its own data key, wrapped by a master key with AES-256-GCM. Record and file IDs are bound as authenticated data, so ciphertexts can't be swapped. Verified by round-trip and tamper-rejection tests.
+- **Atomic queues and cron leases.** Per-doctor queue numbers come from atomic MongoDB updates: 1,000 out of 1,000 unique under concurrent load. Background jobs take Redis `SET NX EX` leases so they never run twice.
+- **Query and auth performance.** Compound indexes cut average query latency by 93% (79.7 → 5.3 ms) across 150K synthetic records, with a 60 s Redis auth cache that falls back to MongoDB.
+- **Safe LLM pipeline.** Symptoms and medical PDFs pass through regex PII redaction before reaching Groq LLaMA (3.1-8b / 4-scout multimodal), behind Redis quotas, audit logs and an 8 s timeout fallback.
+- 12-module Node/Express backend · queued silent JWT refresh · opt-in TOTP MFA · 32+ CI tests (lint, Jest, integration, Playwright).
 
-### 🤖 LLM Post-Training Intern — Ethara AI *(Dec 2025 – Jan 2026)*
-- Evaluated LLM responses on curated problem sets, handling **10,000+ daily interactions**
-- Designed structured prompt–response evaluation workflows, identifying failure cases with detailed reasoning
-- Performed error analysis and provided corrective feedback, highlighting model reasoning gaps
+</details>
 
-### 🌍 Open Source Contributor — GSSoC 2025 · Rank #32 / 3414 *(Aug – Nov 2025)*
-- Merged **48+ PRs** across **10+ repos**, contributing **5,000+ lines of code** — Top 1% global ranking
-- Architected JWT + RBAC authentication system handling **100+ concurrent users** in production
-- Optimized REST API endpoints & MongoDB query plans, cutting average response time by **40%**
-- Shipped 3 production-ready backend features end-to-end; conducted peer code reviews
+<br />
 
----
+<a href="https://github.com/piyushkumar0707/sih-dashboard-test-1">
+  <img src="./assets/travira.svg" width="100%" alt="Travira: throughput 2.2x (22 to 49 req/s), p95 latency down 47% (549 to 289 ms)" />
+</a>
 
-## 🛠️ Featured Projects
+A tourist-safety platform that streams live location and panic alerts to officer dashboards, backed by a Random Forest risk-scoring service.
+**[Live demo](https://travira-iota.vercel.app/)** · **[Code](https://github.com/piyushkumar0707/sih-dashboard-test-1)**
+
+<details>
+<summary><b>Engineering notes</b></summary>
+<br />
+
+- **A slow model that wasn't the model.** Profiling the 200-tree Random Forest FastAPI service in Docker showed thread-pool overhead from `n_jobs=-1` on single-row predictions. Switching to `n_jobs=1` raised throughput 2.2× (22 → 49 req/s) and cut p95 latency 47%, with identical outputs across 500 test inputs.
+- **Race conditions, removed.** Concurrent location updates caused Mongoose `VersionError` 500s (69–79% of requests at 5 clients) and overwrote panic status. Replaced read-modify-write with atomic `findOneAndUpdate` pipelines using `$cond`, plus regression tests.
+- **One security boundary across three services.** Node/Express and two FastAPI services share HS256 JWT verification, server-side RBAC (tourist, officer, admin) and ownership checks, covered by 41 CI tests.
+
+</details>
+
+<br />
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏥 MediQueue (CareQueue + Health-Vault)
-> HIPAA-compliant Healthcare Operations Platform
+**Tutor-AI** · streaming RAG tutor
 
-- **100+ REST APIs** across 13 route modules & 9 MongoDB models; compound indexing cut DB query latency by **55%**
-- **AES-256-CBC** encrypted medical vault with field-level RBAC — secured **200+ patient profiles** with zero plaintext exposure
-- Real-time queue via **Socket.io** handling **50+ concurrent users** at sub-200ms position-update latency
-- JWT + OTP auth with refresh-token rotation & rate limiting (**100 req/min**); 100% write-operation audit log coverage
+Groq-powered tutoring with Server-Sent Events token streaming, RAG document retrieval, an adaptive-difficulty quiz engine and PDF assignment generation.
 
-[![Live](https://img.shields.io/badge/Live-Demo-success?style=flat-square&logo=vercel)](https://medi-queue-ten.vercel.app/)
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/piyushkumar0707/MediQueue)
+<sub>React · Express · MongoDB · Groq · SSE · RAG</sub>
+
+**[Live](https://tutor-ai-nu.vercel.app/)** · **[Code](https://github.com/piyushkumar0707/TUTOR-AI)**
 
 </td>
 <td width="50%" valign="top">
 
-### 🧳 Travira — Microservices Safety Platform
-> Tourism Safety Management · Microservices Architecture
+**TaskFlow** · RBAC project and Kanban platform
 
-- **25+ REST APIs** across **5 decoupled microservices**; shared auth middleware reduced per-service auth code by **60%**
-- Python **FastAPI** AI scoring service with real-time WebSocket streaming at sub-300ms threat-score delivery to **30+ concurrent clients**
-- Deployed 5 independent services with **zero-downtime releases**; unified API gateway served 3 client platforms (Android · React · Admin)
+Project and task management with Admin / Manager / Member roles, JWT sessions, clean route-controller-service layers and Kanban workflows.
 
-[![Live](https://img.shields.io/badge/Live-Demo-success?style=flat-square&logo=vercel)](https://travira-iota.vercel.app/)
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/piyushkumar0707/sih-dashboard-test-1)
+<sub>React · Node.js · Express · MongoDB · JWT · Tailwind</sub>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 Tutor-AI
-> AI-Powered Personalized Learning Assistant
-
-- Intelligent tutoring system with adaptive LLM-powered responses
-- Dynamic Q&A with context-aware explanations
-- Clean, student-friendly UI for seamless learning
-
-[![Live](https://img.shields.io/badge/Live-Demo-success?style=flat-square&logo=vercel)](https://tutor-ai-nu.vercel.app/)
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/piyushkumar0707/TUTOR-AI)
-
-</td>
-<td width="50%" valign="top">
-
-### ✅ TaskFlow
-> Full-Stack Task Management App
-
-- Kanban-style task management with JWT auth & persistent state
-- Clean MERN stack architecture for efficient workflows
-- Responsive UI with real-time updates
-
-[![Live](https://img.shields.io/badge/Live-Demo-success?style=flat-square&logo=vercel)](https://task-flow-two-liard.vercel.app/login)
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/piyushkumar0707/TaskFlow)
+**[Live](https://task-flow-two-liard.vercel.app/login)** · **[Code](https://github.com/piyushkumar0707/TaskFlow)**
 
 </td>
 </tr>
 </table>
 
----
+## Experience
 
-## 💻 Tech Stack
+**AI Development Trainee · Kommonify Ventures** <sub>Sept 2026 – present</sub><br />
+Built the production AI résumé builder on Kommon School's dashboard (server and client): upload a résumé, get a polished full version plus a one-page A4 version. I designed the one-page pipeline: a lossless parser, a deterministic space planner, a single-call LLM writer that adds no new facts, and a client-side render-and-measure loop that fits the page in 3–4 passes.
 
-<div align="center">
+**LLM Post-Training Intern · Ethara AI** <sub>Dec 2025 – Feb 2026</sub><br />
+Evaluated 2,000+ STEM LLM responses against expert golden answers, diagnosed failure patterns (multi-step reasoning errors, factual drift, prompt misreads) and wrote structured correction justifications.
 
-### 🌐 Frontend
-<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,redux,tailwind&theme=dark" />
+**Open Source Contributor · GirlScript Summer of Code** <sub>Aug – Nov 2025</sub><br />
+Ranked **#32 of 3,414** (top 1%) with 48+ merged PRs across 10+ repos. Built the auth backend for a classroom platform: JWT, RBAC middleware and user profiles, replacing an insecure session-cookie approach.
 
-### ⚙️ Backend & Databases
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,mongodb,postgres,mysql&theme=dark" />
+## Toolkit
 
-### 🛠️ Tools & DevOps
-<img src="https://skillicons.dev/icons?i=docker,git,github,postman,vscode,cpp,java&theme=dark" />
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,python,mongodb,redis,mysql,docker,githubactions&theme=dark" alt="Backend tools" /><br />
+  <img src="https://skillicons.dev/icons?i=react,js,ts,tailwind,vite,sklearn,cpp,git,postman&theme=dark" alt="Frontend, ML and tools" />
+</p>
 
-</div>
+**Also:** Socket.io · JWT & refresh rotation · RBAC · rate limiting · AES-256-GCM · TOTP MFA · LLM evaluation & post-training · prompt engineering · RAG & SSE streaming · Playwright · DSA · OOP · DBMS · OS · CN
 
-<br/>
+## Activity
 
-<div align="center">
+<img src="https://raw.githubusercontent.com/piyushkumar0707/piyushkumar0707/output/activity.svg" width="100%" alt="GitHub contributions over the last 12 months" />
 
-| Area | Skills |
+<img src="https://raw.githubusercontent.com/piyushkumar0707/piyushkumar0707/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
+
+## Recognition
+
+| | |
 |---|---|
-| **Backend** | Node.js · Express.js · FastAPI · REST APIs · Microservices · JWT · RBAC · Rate Limiting |
-| **Real-Time** | WebSocket · Socket.io · Event-Driven Architecture · Concurrency Handling |
-| **Security** | AES-256 Encryption · Secure Auth Flows · OTP Verification · Refresh Token Rotation |
-| **Databases** | MongoDB · PostgreSQL · MySQL — Indexing · Query Optimization · Schema Design |
-| **Core CS** | DSA · OOP · DBMS · System Design · OS · Computer Networks |
+| **Amazon ML Summer School 2026** | Shortlisted in the top 3,000 across India; completed the program |
+| **AINCAT 2026** | All India Rank **254** |
+| **Naukri Campus Young Turks 2025** | **98.55 percentile** among 500,000+ participants |
+| **GSSoC 2025** | Rank **#32 / 3,414** (top 1%) · [certificate](./gssoc-certificate.png) |
+| **CodeClash** | **81st** in DSA MasterMind (top 1.5%) · **190th** in CodeSprint Final, out of 6,999+ |
+| **Problem solving** | 630+ problems: 280+ [LeetCode](https://leetcode.com/u/piyushsingh_07/) (100-day badge) · 200+ [GfG](https://www.geeksforgeeks.org/user/121piyushhcdy/) (176th in institute) · 150+ [Code360](https://www.naukri.com/code360/profile/piyushmits) · [Codolio](https://codolio.com/profile/piyush_07) |
 
-</div>
+<details>
+<summary><b>Certifications</b></summary>
+<br />
 
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-![GSSoC](https://img.shields.io/badge/GSSoC_2025-Rank_32_/_3414_(Top_1%25)-gold?style=for-the-badge&logo=github)
-![Naukri](https://img.shields.io/badge/Naukri_Campus-98.55%25_Percentile_(5L+_participants)-blue?style=for-the-badge)
-![DSA](https://img.shields.io/badge/DSA_MasterMind-81st_Rank_(Top_1.5%25)-purple?style=for-the-badge)
-![Hacktoberfest](https://img.shields.io/badge/Hacktoberfest_2025-Supercontributor-orange?style=for-the-badge)
-
-</div>
-
-<br/>
-
-| 🏅 Achievement | 📌 Detail |
-|---|---|
-| 🥇 **GSSoC 2025** | Rank **#32 / 3414** — Top 1% · 48+ Merged PRs · 5,000+ LOC · Certificate of Excellence |
-| 🥇 **Naukri Campus Young Turks 2025** | **98.55 Percentile** among 5 Lakh+ participants |
-| 🏆 **DSA MasterMind** | **81st Rank** / 6,999+ participants (Top 1.5%) |
-| 🥈 **CodeSprint Final** | **190th Rank** among 6,999+ national competitors |
-| 🎯 **Internship Illumination** | **2nd Position** — Asimov Robotics Club |
-| 📊 **GeeksforGeeks** | **176th Institutional Rank** · 499+ problems (140E · 292M · 67H) |
-| 🎃 **Hacktoberfest 2025** | Supercontributor — highest achievement level |
-
----
-
-## 📜 Certifications
-
-| 🏅 Certification | 🏢 Issuer | 📅 |
+| Certification | Issuer | Date |
 |---|---|---|
 | [OCI 2025 Generative AI Professional](https://catalog-education.oracle.com/ords/certview/sharebadge?id=89A6B4FFD84462B69642F0742A7C82A3EE953B34AAF1A909240F9483426A2AF3) | Oracle | Oct 2025 |
 | [OCI 2025 AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=DDF1498F3C03E2F5E7390AC91CE0C39E26BA42BBC06B50A23C351B7DF88CACE1) | Oracle | Sep 2025 |
+| Oracle Fusion AI Agent Studio Foundations | Oracle | Dec 2025 |
+| OpenCV Bootcamp (100% grade) | OpenCV University | Jan 2026 |
 | [Postman API Fundamentals Student Expert](https://badgr.com/public/assertions/NW1Y1z-lSkqoaSV0CYAXYg) | Postman | Sep 2025 |
 | [GfG 160 Days of Problem Solving](https://media.geeksforgeeks.org/courses/certificates/13ab697fc9d09addbe68a46d0177a6b8.pdf) | GeeksforGeeks | May 2025 |
-| [DSA MasterMind — Certificate of Excellence](https://unstop.com/certificate-preview/babebcc2-2a6d-4c5e-a8e7-1250d4e6e61b) | Unstop | Jun 2025 |
-| [CodeSprint — Certificate of Excellence](https://unstop.com/certificate-preview/a6d99b6e-2e2b-4c1f-9257-cd9088ae46a7) | Unstop | Jul 2025 |
-| [GSSoC 2025 — Certificate of Excellence](https://github.com/piyushkumar0707/piyushkumar0707/blob/main/gssoc-certificate.png) | GirlScript Foundation | 2025 |
 
----
+All certificates, with full-size images, are on [piyush-singh.dev](https://piyush-singh.dev/#certificates).
 
-## 📊 GitHub Stats
+</details>
 
-<div align="center">
+<br />
 
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=piyushkumar0707&theme=tokyonight)
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=piyushkumar0707&theme=tokyonight)
-
-<br/>
-
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=piyushkumar0707&theme=tokyonight&hide_border=true)
-
-<br/>
-
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=piyushkumar0707&theme=tokyonight)
-
-</div>
-
----
-
-## 🧩 Coding Profiles
-
-<div align="center">
-
-[![Codolio](https://img.shields.io/badge/Codolio-39_Awards-orange?style=for-the-badge&logo=code&logoColor=white)](https://codolio.com/profile/piyush_07)
-[![LeetCode](https://img.shields.io/badge/LeetCode-499+_Problems_Solved-yellow?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/piyushsingh_07/)
-[![GeeksforGeeks](https://img.shields.io/badge/GfG-176th_Inst._Rank-darkgreen?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/121piyushhcdy/)
-[![Coding Ninjas](https://img.shields.io/badge/Coding_Ninjas-Active-red?style=for-the-badge)](https://www.naukri.com/code360/profile/piyushmits)
-
-</div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/piyushkumar0707/piyushkumar0707/output/snake.svg" alt="Contribution Snake" />
-
-</div>
-
----
-
-<div align="center">
-
-### 💫 *"Code is like humor. When you have to explain it, it's bad."*
-
-**🚀 Let's connect and build something amazing together!**
-
-</div>
+<p align="center">
+  <b>Have a hard problem? Let's talk.</b><br />
+  <a href="mailto:121piyush466mits@gmail.com">121piyush466mits@gmail.com</a> · <a href="https://piyush-singh.dev/">piyush-singh.dev</a>
+</p>
