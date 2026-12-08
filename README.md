@@ -1,86 +1,36 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff7a18,50:ff3d7f,100:b44bff&height=210&section=header&text=Piyush%20Kumar%20Singh&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Backend%20%C2%B7%20Full-Stack%20%C2%B7%20AI%20Engineer&descSize=19&descAlignY=58&animation=fadeIn" width="100%" alt="Piyush Kumar Singh — Backend · Full-Stack · AI Engineer" />
+<a href="https://piyush-singh.dev/">
+  <img src="./assets/hero.svg" width="100%" alt="Piyush Kumar Singh — backend, full-stack and AI engineer. AI Development Trainee at Kommonify Ventures. Open to SDE, backend and AI roles, class of 2027." />
+</a>
 
 <p align="center">
-  <a href="https://piyush-singh.dev/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=900&color=FF3D7F&center=true&vCenter=true&width=620&lines=Building+AI+tools+%40+Kommonify+Ventures+%F0%9F%A4%96;Backends+that+hold+up+under+load+%E2%9A%A1;GSSoC+2025+Top+1%25+%C2%B7+Rank+%2332+%2F+3%2C414+%F0%9F%8F%86;Open+to+2027+SDE+%26+AI+roles+%F0%9F%9A%80" alt="Typing intro" />
-  </a>
+  <a href="https://piyush-singh.dev/"><img src="https://img.shields.io/badge/Portfolio-piyush--singh.dev-ff3d7f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://piyush-singh.dev/resumes/Piyush_Fullstack_Resume.pdf"><img src="https://img.shields.io/badge/Résumé-PDF-b44bff?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Résumé" /></a>
+  <a href="https://www.linkedin.com/in/piyush-kumar-singh-702360287/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:121piyush466mits@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+## 🚀 Things I've shipped
+
+<p align="center">
+  <a href="https://medi-queue-ten.vercel.app/"><img src="./assets/project-mediqueue.svg" width="49%" alt="MediQueue: healthcare queues, encrypted vault and AI triage. Query latency cut 93%." /></a>
+  <a href="https://travira-iota.vercel.app/"><img src="./assets/project-travira.svg" width="49%" alt="Travira: live tourist safety with ML risk scoring. 2.2x throughput, p95 latency down 47%." /></a>
+  <a href="https://tutor-ai-nu.vercel.app/"><img src="./assets/project-tutorai.svg" width="49%" alt="Tutor-AI: streaming RAG tutor with adaptive quizzes." /></a>
+  <a href="https://task-flow-two-liard.vercel.app/login"><img src="./assets/project-taskflow.svg" width="49%" alt="TaskFlow: team projects, Kanban and 3-role RBAC." /></a>
 </p>
 
 <p align="center">
-  <a href="https://piyush-singh.dev/"><img src="https://img.shields.io/badge/Portfolio-ff3d7f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/piyush-kumar-singh-702360287/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:121piyush466mits@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://piyush-singh.dev/resumes/Piyush_Fullstack_Resume.pdf"><img src="https://img.shields.io/badge/Résumé-b44bff?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Résumé" /></a>
-  <a href="https://leetcode.com/u/piyushsingh_07/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <sub>Click a card for the live app · Code:
+  <a href="https://github.com/piyushkumar0707/MediQueue">MediQueue</a> ·
+  <a href="https://github.com/piyushkumar0707/sih-dashboard-test-1">Travira</a> ·
+  <a href="https://github.com/piyushkumar0707/TUTOR-AI">Tutor-AI</a> ·
+  <a href="https://github.com/piyushkumar0707/TaskFlow">TaskFlow</a></sub>
 </p>
 
-## 🙋‍♂️ About me
-
-- 🤖 Building the **AI résumé builder** at **Kommonify Ventures**, live across Kommon School's partner colleges
-- 🧠 Ex-**LLM post-training intern** at Ethara AI, where I evaluated 2,000+ STEM model answers
-- 🎓 B.Tech IT (AI & Robotics) at **MITS Gwalior**, class of 2027
-- 🏆 **GSSoC 2025 top 1%** · **AIR 254** in AINCAT 2026 · **Amazon ML Summer School 2026**
-- ⚡ Fun fact: I made an ML service **2.2× faster** by changing one parameter
-- 🎯 Looking for **SDE, backend and AI engineering** roles for 2027
-
-## 🛠️ Tech stack
+## 🛠️ Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,python,react,ts,js,mongodb,redis,mysql,docker,githubactions,tailwind,vite,sklearn,cpp,git,postman&perline=9" alt="Node.js, Express, FastAPI, Python, React, TypeScript, JavaScript, MongoDB, Redis, MySQL, Docker, GitHub Actions, Tailwind, Vite, scikit-learn, C++, Git, Postman" />
 </p>
-
-## 🚀 Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏥 [MediQueue](https://github.com/piyushkumar0707/MediQueue)
-Healthcare queues, an encrypted medical vault and AI symptom triage.
-
-![](https://img.shields.io/badge/⚡_query_latency-−93%25-ff3d7f?style=flat-square)
-![](https://img.shields.io/badge/🔐-AES--256--GCM-b44bff?style=flat-square)
-
-[Live demo](https://medi-queue-ten.vercel.app/) · [Code](https://github.com/piyushkumar0707/MediQueue)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧭 [Travira](https://github.com/piyushkumar0707/sih-dashboard-test-1)
-Tourist safety: live location, panic alerts and ML risk scores.
-
-![](https://img.shields.io/badge/⚡_throughput-2.2×-ff7a18?style=flat-square)
-![](https://img.shields.io/badge/⏱️_p95-−47%25-ff3d7f?style=flat-square)
-
-[Live demo](https://travira-iota.vercel.app/) · [Code](https://github.com/piyushkumar0707/sih-dashboard-test-1)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎓 [Tutor-AI](https://github.com/piyushkumar0707/TUTOR-AI)
-An AI tutor with streaming answers, RAG and adaptive quizzes.
-
-![](https://img.shields.io/badge/Groq-SSE_streaming-f55036?style=flat-square)
-![](https://img.shields.io/badge/RAG-adaptive_quizzes-2ea043?style=flat-square)
-
-[Live demo](https://tutor-ai-nu.vercel.app/) · [Code](https://github.com/piyushkumar0707/TUTOR-AI)
-
-</td>
-<td width="50%" valign="top">
-
-### ✅ [TaskFlow](https://github.com/piyushkumar0707/TaskFlow)
-Projects and Kanban boards with Admin, Manager and Member roles.
-
-![](https://img.shields.io/badge/🔑-RBAC_+_JWT-3fb6ff?style=flat-square)
-![](https://img.shields.io/badge/📋-Kanban-ffc53d?style=flat-square)
-
-[Live demo](https://task-flow-two-liard.vercel.app/login) · [Code](https://github.com/piyushkumar0707/TaskFlow)
-
-</td>
-</tr>
-</table>
 
 ## 🏆 Highlights
 
@@ -105,4 +55,9 @@ Projects and Kanban boards with Admin, Manager and Member roles.
   <img src="https://raw.githubusercontent.com/piyushkumar0707/piyushkumar0707/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b44bff,50:ff3d7f,100:ff7a18&height=110&section=footer" width="100%" alt="" />
+<p align="center">
+  <b>Have a hard problem? Let's talk.</b><br />
+  <a href="mailto:121piyush466mits@gmail.com">121piyush466mits@gmail.com</a> · <a href="https://piyush-singh.dev/">piyush-singh.dev</a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b44bff,50:ff3d7f,100:ff7a18&height=100&section=footer" width="100%" alt="" />
